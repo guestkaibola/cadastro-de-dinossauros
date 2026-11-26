@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+:root {
+    --verde-escuro: #173d32;
+    --verde: #2f7654;
+    --verde-claro: #dcebd8;
+    --areia: #f4edda;
+    --marrom: #75543a;
+    --texto: #26382d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 18px;
+    font-family: 'Nunito', sans-serif;
+    color: var(--texto);
+    background:
+        radial-gradient(circle at 12% 15%, rgba(185, 209, 151, .45), transparent 25%),
+        radial-gradient(circle at 88% 80%, rgba(173, 194, 128, .35), transparent 28%),
+        linear-gradient(135deg, #e7efd9, #f5efdc 55%, #dce8d1);
+}
+
+.container {
+    width: min(900px, 100%);
+    margin: 0 auto;
+}
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.icone {
+    display: inline-grid;
+    place-items: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 24px;
+    font-size: 42px;
+    background: #fff9e9;
+    box-shadow: 0 8px 22px rgba(39, 68, 43, .12);
+}
+
+.subtitulo {
+    margin: 14px 0 4px;
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+h1 {
+    margin: 0;
+    color: var(--verde-escuro);
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 900;
+}
+
+.descricao {
+    margin: 8px 0 0;
+    color: #607263;
+}
+
+.painel {
+    margin-bottom: 22px;
+    padding: 26px;
+    border: 1px solid rgba(70, 105, 68, .14);
+    border-radius: 20px;
+    background: rgba(255, 253, 244, .92);
+    box-shadow: 0 12px 30px rgba(42, 66, 42, .09);
+}
+
+h2 {
+    margin: 0 0 20px;
+    color: var(--verde-escuro);
+    font-size: 21px;
+    font-weight: 900;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: end;
+    gap: 14px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+label {
+    color: #526653;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #cbd8c5;
+    border-radius: 11px;
+    outline: none;
+    background: #fff;
+    color: var(--texto);
+    font: inherit;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+input:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(47, 118, 84, .13);
+}
+
+button {
+    min-height: 48px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 11px;
+    background: var(--verde);
+    color: white;
+    font: inherit;
+    font-weight: 900;
+    cursor: pointer;
+    transition: transform .2s, background .2s;
+}
+
+button:hover {
+    background: var(--verde-escuro);
+    transform: translateY(-2px);
+}
+
+.titulo-tabela {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.titulo-tabela h2 {
+    margin-bottom: 16px;
+}
+
+.contador {
+    margin-bottom: 16px;
+    padding: 6px 11px;
+    border-radius: 30px;
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.tabela-responsiva {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #e8efdf;
+}
+
+th, td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e6e9dc;
+}
+
+th {
+    color: var(--verde-escuro);
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+}
+
+td {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+tbody tr:hover {
+    background: #f7f8ef;
+}
+
+.periodo {
+    display: inline-block;
+    padding: 5px 11px;
+    border-radius: 30px;
+    background: #f2e6ce;
+    color: var(--marrom);
+    font-size: 12px;
+    font-weight: 900;
+}
+
+footer {
+    padding: 5px 0 15px;
+    color: #71816d;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 24px 13px;
+    }
+
+    .painel {
+        padding: 20px 16px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 12px 10px;
+    }
+}

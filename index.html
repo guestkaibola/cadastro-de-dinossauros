@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Cadastro de Dinossauros</title>
+</head>
+<body>
+    <main class="container">
+        <header class="cabecalho">
+            <span class="icone">🦖</span>
+            <p class="subtitulo">MUNDO PRÉ-HISTÓRICO</p>
+            <h1>Cadastro de Dinossauros</h1>
+            <p class="descricao">Explore e registre os gigantes que dominaram a Terra.</p>
+        </header>
+
+        <section class="painel">
+            <h2>Adicionar dinossauro</h2>
+            <form id="formAluno">
+                <div class="campo">
+                    <label for="nome">Nome do dinossauro</label>
+                    <input type="text" id="nome" placeholder="Ex.: Tiranossauro Rex" required>
+                </div>
+                <div class="campo">
+                    <label for="curso">Período</label>
+                    <input type="text" id="curso" placeholder="Ex.: Cretáceo" required>
+                </div>
+                <button id="btnSalvar" type="submit">Cadastrar dinossauro</button>
+            </form>
+        </section>
+
+        <section class="painel tabela-painel">
+            <div class="titulo-tabela">
+                <h2>Dinossauros cadastrados</h2>
+                <span class="contador">🦴 Fichas da coleção</span>
+            </div>
+            <div class="tabela-responsiva">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Posição</th>
+                            <th>Dinossauro</th>
+                            <th>Período</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpoTabela"></tbody>
+                </table>
+            </div>
+        </section>
+        <footer>Uma viagem de milhões de anos começa aqui.</footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
